@@ -1,8 +1,8 @@
----
+
 ### APIs
 * Food2Fork for Recipes
 * Nutrionix for Nutritional Information
----
+
 ### Description
 Many recipe sites do not have nutritional information to go along with their recipes and ingredients, and those that do, do not offer the ability to switch out items and view the updated nutritional information.
 
