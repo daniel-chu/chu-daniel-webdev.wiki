@@ -43,7 +43,7 @@ There will be a social aspect to the web application as well, where users may sh
 
 * Verified Recipe Posters
     - Goals  
-        - Be able to post recipes to a global feed/group  
+        - Be able to post recipes to a global feed
         - Be able to create, edit, remove their own recipes  
         - Be able to get feedback on their recipes from other users  
     - Relationships with other Users  
@@ -52,3 +52,15 @@ There will be a social aspect to the web application as well, where users may sh
     - Relationships with Domain Objects
         - A verified poster can have many posted recipes
         - A verified poster can have many comments
+
+* Group Owners
+    - Goals
+        - Be able to create a group for sharing recipes
+        - Be able to moderate this group
+        - Be able to create, edit, remove their own recipes
+    - Relationships with other Users
+        - Be able to approve and remove users to groups they own
+        - Be able to follow other users
+    - Relationships with Domain Objects
+        - A group owner can have many groups
+        - A group owner can have many recipes
