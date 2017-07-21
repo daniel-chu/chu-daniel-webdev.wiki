@@ -29,7 +29,7 @@ There will be a social aspect to the web application as well, where users may sh
 
 ### Potential User Roles
 
-* Regular User  
+* Regular User
     - Goals  
         - Be able to search, create, and edit recipes  
         - Be able to view and edit nutritional information for those recipes  
@@ -41,7 +41,7 @@ There will be a social aspect to the web application as well, where users may sh
         - A user can have many recipes  
         - A user can have many comments  
 
-* Verified Recipe Posters  
+* Verified Recipe Posters
     - Goals  
         - Be able to post recipes to a global feed/group  
         - Be able to create, edit, remove their own recipes  
