@@ -16,11 +16,39 @@ There will be a social aspect to the web application as well, where users may sh
 ### Potential Domain Objects
 
 * Recipe  
-    - A recipe will have a one to many relationship with ingredients  
-    - A recipe will have a one to one relationship with its nutritional information  
+    - A recipe has a many to many relationship with ingredients
+    - A recipe has a one to one relationship with its nutritional information  
 * Ingredient  
-    - A recipe will have a one to many relationship with ingredients  
-    - An ingredient will have a one to one relationship with nutritional information for that ingredient  
+    - An ingredient has a many to many relationship with recipes 
+    - An ingredient has a one to one relationship with its nutritional information
 * Nutritional Information  
-    - An ingredient will have a one to one relationship with nutritional information for that ingredient  
-    - A recipe will have a one to one relationship with its nutritional information  
+    - An ingredient has a one to one relationship with its nutritional information 
+    - A recipe has a one to one relationship with its nutritional information  
+* Comments
+    - A comment has a many to one relationship with recipes
+
+### Potential User Roles
+
+* Regular User  
+    - Goals  
+        - Be able to search, create, and edit recipes  
+        - Be able to view and edit nutritional information for those recipes  
+        - Be able to comment on and rate recipes  
+    - Relationships with other Users  
+        - Be able to follow other users  
+        - Be able to comment on recipes  
+    - Relationships with Domain Objects  
+        - A user can have many recipes  
+        - A user can have many comments  
+
+* Verified Recipe Posters  
+    - Goals  
+        - Be able to post recipes to a global feed/group  
+        - Be able to create, edit, remove their own recipes  
+        - Be able to get feedback on their recipes from other users  
+    - Relationships with other Users  
+        - Be able to follow other users  
+        - Be able to comment on recipes  
+    - Relationships with Domain Objects
+        - A verified poster can have many posted recipes
+        - A verified poster can have many comments
