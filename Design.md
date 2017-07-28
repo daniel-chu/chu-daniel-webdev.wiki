@@ -1,7 +1,7 @@
 ## UML Class Diagram
 ![project design](http://i.imgur.com/FuXrHei.png)
 
-This is designed so that all recipes will be unique to one user, so when one user decides to use and edit a recipe someone else shared, they will create their own copy. Ingredients are unique to the recipe, because people may choose different quantities, and different nutritional facts, based on brand or other small subtleties. There would be no need to reuse the ingredient objects across recipes.
+This is designed so that recipes will be unique to one user, so when one user decides to use and edit a recipe someone else shared, they will create their own copy. Ingredients are unique to the recipe, because people may choose different quantities, and different nutritional facts, based on brand or other small subtleties. There would be no need to reuse the ingredient objects across recipes.
 
 **User**   
 - will be able to follow, and be followed by other users.  
