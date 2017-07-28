@@ -1,5 +1,5 @@
 ## UML Class Diagram
-![project design](http://imgur.com/FuXrHei)
+![project design](http://i.imgur.com/FuXrHei.png)
 
 User   
 - will be able to follow, and be followed by other users.  
