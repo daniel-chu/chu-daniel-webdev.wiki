@@ -16,10 +16,10 @@ There will be a social aspect to the web application as well, where users may sh
 ### Potential Domain Objects
 
 * Recipe  
-    - A recipe has a many to many relationship with ingredients
+    - A recipe has a one to many relationship with ingredients
     - A recipe has a one to one relationship with its nutritional information  
 * Ingredient  
-    - An ingredient has a many to many relationship with recipes 
+    - An ingredient has a many to one relationship with recipes 
     - An ingredient has a one to one relationship with its nutritional information
 * Nutritional Information  
     - An ingredient has a one to one relationship with its nutritional information 
