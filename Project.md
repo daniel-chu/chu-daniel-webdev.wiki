@@ -1,3 +1,5 @@
+Link to project's github repository: https://github.com/daniel-chu/recipe-tracker-webdev
+
 ### APIs
 * Food2Fork for Recipes
 * Nutrionix for Nutritional Information
