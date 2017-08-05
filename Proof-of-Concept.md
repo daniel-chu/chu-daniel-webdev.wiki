@@ -1,3 +1,4 @@
+Link to project's github repository: https://github.com/daniel-chu/recipe-tracker-webdev
 Link to the Project: https://recipe-tracker-webdev.herokuapp.com/  
 Testing the Food2Fork API: https://recipe-tracker-webdev.herokuapp.com/#!/testFood2Fork  
 Testing the Nutritionix API: https://recipe-tracker-webdev.herokuapp.com/#!/testNutritionix  
