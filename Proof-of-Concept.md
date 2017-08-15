@@ -1,6 +1,8 @@
 Link to project's github repository: https://github.com/daniel-chu/recipeat
 
 Link to the Project: https://recip-eat.herokuapp.com/  
+
+**(These links DO NOT exist anymore since the project is implemented now)**  
 Testing the Food2Fork API: https://recip-eat.herokuapp.com/#!/testFood2Fork  
 Testing the Nutritionix API: https://recip-eat.herokuapp.com/#!/testNutritionix  
 
