@@ -1,4 +1,4 @@
-Link to project's github repository: https://github.com/daniel-chu/recipe-tracker-webdev
+Link to project's github repository: https://github.com/daniel-chu/recipeat
 
 ### APIs
 * Food2Fork for Recipes
